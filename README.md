@@ -1,7 +1,7 @@
 # Overdrive Manager
 
 <p align="center">
-  <img src="docs/OverdriveManager-Logo.png" alt="Overdrive Manager Logo" width="180">
+  <img src="OverdriveManager-Logo.png" alt="Overdrive Manager Logo" width="180">
 </p>
 
 <h3 align="center">Your Race. Your Control.</h3>
